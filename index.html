@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <form class="task-form">
+        <input type="text" placeholder="Enter task title..." required>
+        <input type="date" required>
+        <select>
+          <option value="low">Low Priority</option>
+          <option value="medium">Medium Priority</option>
+          <option value="high">High Priority</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filter-section">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Active</button>
+      <button class="filter-btn">Completed</button>
+    </section>
+
+    <section class="tasks-section">
+      <ul class="task-list">
+        <li class="task-item completed">
+          <input type="checkbox" checked>
+          <span class="task-title">Complete Flutter Assignment</span>
+          <span class="badge high">High</span>
+          <span class="due-date">2027-01-01</span>
+          <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Prepare Final Presentation</span>
+          <span class="badge high">High</span>
+          <span class="due-date">2027-01-02</span>
+          <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Buy Bus Ticket</span>
+          <span class="badge medium">Medium</span>
+          <span class="due-date">2027-01-02</span>
+          <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" checked>
+          <span class="task-title">Setup VS Code Environment</span>
+          <span class="badge low">Low</span>
+          <span class="due-date">2026-12-31</span>
+          <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Submit MERN Exercise 1</span>
+          <span class="badge medium">Medium</span>
+          <span class="due-date">2027-01-02</span>
+          <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2027 My Daily Tasks App</p>
+  </footer>
+</body>
+</html>
